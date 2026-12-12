@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ZCode 深色主题的底色（网页 theme-color 就是这个值）：启动画面、输入链接的界面都用它 -->
+    <color name="brand_bg">#FF161616</color>
+    <color name="brand_fg">#FFFFFFFF</color>
+    <color name="brand_muted">#FF9B9B9F</color>
+    <color name="brand_surface">#FF232325</color>
+    <color name="brand_stroke">#FF3A3A3E</color>
+    <color name="brand_accent">#FF6EA8FE</color>
+    <color name="brand_danger">#FFFF7B72</color>
+</resources>

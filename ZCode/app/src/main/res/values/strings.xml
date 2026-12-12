@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZCode</string>
+
+    <!-- 桌面长按菜单 -->
+    <string name="shortcut_edit_link_short">改链接</string>
+    <string name="shortcut_edit_link_long">修改链接</string>
+
+    <!-- 粘贴 / 修改链接的界面（第一次打开时出现，之后只在桌面长按菜单里进得来） -->
+    <string name="link_title_first">粘贴你的 ZCode 链接</string>
+    <string name="link_msg_first">把 ZCode 给你的专属链接粘贴到这里。只需要这一次，以后打开 ZCode 会自动进入。</string>
+    <string name="link_title_edit">修改 ZCode 链接</string>
+    <string name="link_msg_edit">粘贴新的链接，保存后会立刻用新链接打开。</string>
+    <string name="link_hint">https://zcode.z.ai/…</string>
+    <string name="link_paste">粘贴</string>
+    <string name="link_save">保存并打开</string>
+    <string name="link_invalid">这不是一个有效的链接，需要以 http:// 或 https:// 开头。</string>
+    <string name="link_clipboard_empty">剪贴板里没有内容</string>
+    <string name="link_clipboard_invalid">剪贴板里的内容不是链接。可以先复制 ZCode 的链接，再回来粘贴</string>
+
+    <string name="close_window">关闭</string>
+    <string name="pick_file">选择文件</string>
+    <string name="no_file_picker">没有找到可用的文件选择器</string>
+    <string name="no_app_for_link">没有应用可以打开这个链接</string>
+    <string name="retry_now">立即重试</string>
+    <string name="reload">重新加载</string>
+
+    <string name="download_started">已开始下载：%1$s</string>
+    <string name="download_saved">已保存到「下载」：%1$s</string>
+    <string name="download_failed">下载失败</string>
+    <string name="download_too_large">文件太大，手机端暂不支持下载</string>
+    <string name="download_desc">ZCode</string>
+
+    <string name="err_network_title">连不上服务器</string>
+    <string name="err_network_msg">网络不通或服务器没有响应，正在自动重试…</string>
+    <string name="err_server_title">服务暂时不可用（%1$d）</string>
+    <string name="err_server_msg">可能正在重启或临时故障，正在自动重试…</string>
+    <string name="err_server_long_msg">已经重试了一阵子还没连上，服务可能需要更长时间恢复。会一直自动重试，也可以稍后再打开。</string>
+    <string name="err_timeout_title">连接超时</string>
+    <string name="err_timeout_msg">服务器迟迟没有响应，正在自动重试…</string>
+    <string name="err_link_title">链接打不开（%1$d）</string>
+    <string name="err_link_msg">服务器没有接受这个链接，可能是链接已经更换或失效。\n\n回到桌面，长按 ZCode 图标，点「修改链接」换一个新的。</string>
+    <string name="err_security_title">无法建立安全连接</string>
+    <string name="err_webview_title">系统 WebView 组件不可用</string>
+    <string name="err_webview_msg">这台手机的系统缺少或禁用了 Android System WebView，ZCode 无法显示网页。</string>
+    <string name="err_manual_hint">点「立即重试」再试一次。</string>
+    <string name="err_retry_count">已重试 %1$d 次</string>
+
+    <string name="stall_title">页面加载很慢，可能卡住了</string>
+    <string name="stall_msg">网络可能不太稳定</string>
+</resources>

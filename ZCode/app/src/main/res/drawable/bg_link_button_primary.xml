@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 「保存并打开」：白底黑字的主按钮，带点击涟漪。 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#33999999">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFFFF" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+</ripple>

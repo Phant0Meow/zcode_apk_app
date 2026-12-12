@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 桌面长按图标弹出的菜单。改链接的唯一入口就在这里（App 内没有别的按钮）。 -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_link"
+        android:shortcutId="edit_link"
+        android:shortcutLongLabel="@string/shortcut_edit_link_long"
+        android:shortcutShortLabel="@string/shortcut_edit_link_short">
+        <intent
+            android:action="in.meow.zcode.action.EDIT_LINK"
+            android:targetClass="in.meow.zcode.LinkActivity"
+            android:targetPackage="in.meow.zcode" />
+    </shortcut>
+</shortcuts>

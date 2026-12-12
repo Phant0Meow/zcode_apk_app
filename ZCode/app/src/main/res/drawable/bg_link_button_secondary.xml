@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 「粘贴」：次要按钮，带点击涟漪。 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#33FFFFFF">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FF2A2A2D" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+</ripple>

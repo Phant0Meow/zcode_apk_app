@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ZCode 的 logo（取自官方网页启动画面里内嵌的矢量路径，和官方图标一致）。
+     放在 108dp 画布的正中、宽 48dp：落在桌面图标的安全区里，各种形状的桌面蒙版都裁不到它。
+     同时用作桌面图标前景、启动画面图标和错误面板上的图标。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="0.1875"
+        android:scaleY="0.1875"
+        android:translateX="30"
+        android:translateY="33.5625">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M134.4,0.130152 L116.48,25.6022 C113.665,29.5699 109.054,32.0019 104.064,32.0019 H6.3999 V0 C6.3999,0.130149 134.4,0.130152 134.4,0.130152 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M256,0.130127 L102.401,217.732 H0 L153.599,0.130127 H256 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M121.601,217.732 L139.65,192.134 C142.465,188.166 147.076,185.734 152.067,185.734 H249.604 V217.736 H121.601 V217.732 Z" />
+    </group>
+</vector>

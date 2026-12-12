@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 公共部分。Theme.ZCode 在 values-v31 里追加系统启动画面的配置。
+         基础主题统一用深色：ZCode 默认深色主题，壳自己的颜色也由代码按网页主题设置，不依赖系统深浅色。 -->
+    <style name="Theme.ZCode.Base" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">@color/brand_accent</item>
+    </style>
+
+    <style name="Theme.ZCode" parent="Theme.ZCode.Base" />
+</resources>

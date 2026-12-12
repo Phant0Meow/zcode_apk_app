@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'in.meow.zcode'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "in.meow.zcode"
+        // Android 7.0 起。桌面长按菜单里的快捷方式要 Android 7.1 起才有
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName "1.0.0"
+        // WebView 远程调试（电脑上连调试端口）默认关闭。开发调试时用 -PwebDebug=true 打开，
+        // 交付的安装包必须是 false：开着的话，连了电脑并授权 USB 调试的人就能看到网页里的内容
+        buildConfigField "boolean", "WEB_DEBUG", project.hasProperty("webDebug") ? "true" : "false"
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    signingConfigs {
+        // 自签名证书。以后重新打包必须用同一把钥匙，新 APK 才能直接覆盖安装、保留已保存的链接。
+        // 钥匙在 keystore/zcode-debug.keystore。
+        zcode {
+            storeFile file('../keystore/zcode-debug.keystore')
+            storePassword 'android'
+            keyAlias 'zcode'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.zcode
+            minifyEnabled false
+        }
+        debug {
+            // debug 与 release 用同一把钥匙，互相也能覆盖安装
+            signingConfig signingConfigs.zcode
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

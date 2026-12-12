@@ -1,0 +1,4 @@
+// 顶层构建脚本：只声明插件版本，应用配置见 app/build.gradle。
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}

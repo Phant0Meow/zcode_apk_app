@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- 网络恢复时立刻重连 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- ZCode 网页的语音输入需要麦克风；只在用到时才弹系统授权框 -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- 系统 WebView 录音时要求同时持有这个权限，否则它一个录音设备都不给（普通权限，不会弹框） -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <application
+        android:allowBackup="false"
+        android:hardwareAccelerated="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ZCode"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|colorMode|density"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:resizeableActivity="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- 桌面长按图标弹出的菜单。改链接的唯一入口。 -->
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+        </activity>
+
+        <!--
+          粘贴 / 修改链接。必须 exported：桌面启动快捷方式时是从 App 外面启动它的。
+          它不接收任何外来数据，只把用户自己粘贴的链接存下来。
+          taskAffinity 留空 + 不出现在多任务列表、关掉后任务立刻消失：从桌面长按菜单进来时它单独占一个
+          看不见的任务，不会动到后面主界面的任务（网页状态原样保留），也不会在「最近任务」里留一张空卡片。
+        -->
+        <activity
+            android:name=".LinkActivity"
+            android:autoRemoveFromRecents="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|colorMode|density"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:label="@string/shortcut_edit_link_long"
+            android:taskAffinity=""
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>

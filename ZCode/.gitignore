@@ -1,0 +1,14 @@
+# Gradle / IDE
+.gradle/
+.idea/
+*.iml
+
+# 本机专属配置（SDK 路径）
+local.properties
+
+# 构建产物
+build/
+app/build/
+
+# 签名钥匙：只留本机，绝不入库
+keystore/

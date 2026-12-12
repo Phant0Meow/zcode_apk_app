@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12 之前的启动画面：ZCode 的深色底 + 居中的白色 logo。
+     不分深浅色：ZCode 默认就是深色主题，启动画面和它的品牌色保持一致。 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/brand_bg" />
+    <item
+        android:width="288dp"
+        android:height="288dp"
+        android:drawable="@drawable/ic_zcode_logo"
+        android:gravity="center" />
+</layer-list>
